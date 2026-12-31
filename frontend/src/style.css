@@ -1,0 +1,25 @@
+* { box-sizing:border-box }
+body { background:#f7f7f1; color:#173d35; font:16px system-ui; margin:0 }
+main { width:min(680px,92%); margin:5vh auto }
+header,form,article,button,nav { display:flex; align-items:center; gap:8px }
+header { font-weight:800; font-size:24px; letter-spacing:-1px }
+time { margin-left:auto; font-size:14px; letter-spacing:0; font-weight:500 }
+section { margin:28px 0 16px; background:#174c40; border-radius:24px; color:white; padding:6% }
+section svg { float:right; color:#ffcf85; width:30% }
+h1 { font-size:clamp(32px,6vw,46px); margin:0; letter-spacing:-2px }
+p { margin:8px 0 }
+progress { width:55%; height:10px; accent-color:#d4f994 }
+form,article,aside { background:white; padding:10px; border:1px solid #dedfd6; border-radius:16px }
+input,span { flex:1; min-width:0; overflow-wrap:anywhere }
+input { border:none; padding:10px; font:inherit }
+button { background:none; color:#48665f; border:none; font:bold 14px system-ui; padding:10px; border-radius:10px; cursor:pointer }
+button svg { width:18px; height:18px }
+button:hover,button[aria-pressed=true] { background:#e0ecdd; color:#164338 }
+.primary,.box[aria-checked=true] { background:#195748; color:white }
+button:disabled { opacity:.55; cursor:default }
+nav { margin:24px 0 14px }
+article { margin-bottom:8px; padding-left:18px }
+.box { border:2px solid #90aa9e; border-radius:50%; width:23px; height:23px; padding:1px; margin-right:6px }
+aside,s { color:#657770 }
+aside { padding:48px 16px; text-align:center; border-style:dashed }
+[role=alert] { color:#a23121 }
